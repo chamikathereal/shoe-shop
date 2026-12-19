@@ -4,14 +4,16 @@
   "sideEffects": false,
   "type": "module",
   "scripts": {
-    "dev": "node init && vite dev",
-    "build": "node init && vite build",
-    "build:dev": "node init && vite build --mode development",
+    "dev": "vite dev",
+    "build": "vite build",
+    "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",
     "format": "prettier --write .",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "predev": "node scripts/security-guard.mjs",
+    "prebuild": "node scripts/security-guard.mjs"
   },
   "overrides": {
     "rolldown": "1.2.1"
